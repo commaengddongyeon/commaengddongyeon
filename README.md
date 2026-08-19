@@ -3,7 +3,7 @@
     </div>
     <div style="text-align: left;"> 
     <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> HI👋 </h2>  
-    <div style="font-weight: 700; font-size: 15px; text-align: left; color: #282d33;"> <li> KOREATECH CSE ~26</li><li> Digital HANARO 25.08 ~ 26.02</li><li> SEMES SW INTERNSHIP 26.09~</li> </div> 
+    <div style="font-weight: 700; font-size: 15px; text-align: left; color: #282d33;"> <li> KOREATECH CSE ~26</li><li> Digital HANARO 24.08 ~ 25.02</li><li> SEMES SW INTERNSHIP 26.09~</li> </div> 
     </div>
     <div style="text-align: left;">
     <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🛠️ Tech Stacks </h2> <br> 
